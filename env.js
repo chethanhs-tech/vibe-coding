@@ -1,0 +1,4 @@
+window.ENV = { 
+  SUPABASE_URL: "https://fxcfipuwkbdgvjxqkuxl.supabase.co",
+  SUPABASE_ANON_KEY: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ4Y2ZpcHV3a2JkZ3ZqeHFrdXhsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU1NTIzNTIsImV4cCI6MjA5MTEyODM1Mn0.0eDSqwbePhQyY9Usxo4UXYZBDEfO_PVD-t6wNMvXSiM"
+};
